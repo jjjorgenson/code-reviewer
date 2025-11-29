@@ -1,8 +1,8 @@
-# BMAX - Orchestrating BMAD
+# Prismasthesia - Orchestrating BMAD
 
-Automating [BMAD!](https://github.com/bmad-code-org/BMAD-METHOD) BMAD is great. But what if we... automated it?
+Enable Spotify visualization on living room displays | Users can cast visualizations to Chromecast
 
-Enter BMAX: automate the orchestration of your BMAD project's implementation phase. 
+This project uses [BMAD!](https://github.com/bmad-code-org/BMAD-METHOD) methodology, automated with BMAX orchestration.
 
 ## QuickStart Checklist
 
