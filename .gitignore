@@ -157,3 +157,4 @@ temp/
 # Local configuration (if any)
 config.local.json
 *.local.*
+.vercel
